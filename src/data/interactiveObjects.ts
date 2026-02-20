@@ -229,7 +229,7 @@ export interface PhotoObject {
 }
 
 export const photoObjects: PhotoObject[] = [
-  { name: "Photo-1", websiteName: "Breiz-Cola", url: "https://breiz-cola.fr/" },
+  { name: "Photo-1", websiteName: "Breiz-Cola", url: "https://https://cola-neon.vercel.app/" },
   { name: "Photo-2", websiteName: "Breiz-Cola", url: "#" },
   { name: "Photo-3", websiteName: "Breiz-Cola", url: "#" },
   { name: "Photo-4", websiteName: "Breiz-Cola", url: "#" },
